@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praveen Mallesh Sindagi | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Praveen Mallesh Sindagi - Full Stack Developer and AI Enthusiast from Hubli, Karnataka." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <div class="scroll-progress" id="progress"></div>
+
+  <!-- NAVBAR -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" id="logo">PS<span>.</span></a>
+
+    <!-- VIEW SWITCH: Portfolio / Biodata -->
+    <div class="switch" id="switch" role="tablist" aria-label="Switch view">
+      <span class="thumb"></span>
+      <button type="button" role="tab" data-view="portfolio" class="active" aria-selected="true">Portfolio</button>
+      <button type="button" role="tab" data-view="biodata" aria-selected="false">Biodata</button>
+    </div>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Hackathons</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="btn-mini">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- ================= PORTFOLIO VIEW ================= -->
+  <div id="portfolioView">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="hello">Hi, I'm</p>
+      <h1>Praveen Mallesh <span class="grad">Sindagi</span></h1>
+      <h2 class="typing">I am a <span id="typed"></span><span class="cursor">|</span></h2>
+      <p class="lead">5th Semester CS student building elegant, scalable and high-impact digital solutions, from React frontends to AI-powered backends.</p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn ghost">Get In Touch</a>
+      </div>
+      <div class="socials">
+        <a href="mailto:praveensindagi744@gmail.com" title="Email" aria-label="Email">✉</a>
+        <a href="https://github.com/praveensindagi" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+          <b>GH</b>
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><b>in</b></a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="ring"></div>
+      <div class="photo-wrap">
+        <!-- Put your photo in the same folder as "photo.jpg". If missing, initials show. -->
+        <img src="photo.jpg" alt="Praveen Sindagi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="initials">PS</div>
+      </div>
+      <div class="chip c1">⚛ React</div>
+      <div class="chip c2">🤖 AI</div>
+      <div class="chip c3">🟢 Node.js</div>
+    </div>
+
+    <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h3 class="title reveal"><span>01.</span> Objective</h3>
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <p>A highly motivated and hardworking 4th Semester Computer Science student with an unwavering passion for building elegant, scalable, and high-impact digital solutions. I thrive under pressure, embrace every challenge as a learning opportunity, and consistently go beyond what is expected.</p>
+          <p>As a fresher Full Stack Developer and AI Enthusiast, I bring a rare combination of technical depth, creative problem-solving, and a relentless drive to grow. My goal is to become an exceptional engineer who not only writes clean, efficient code but also builds products that genuinely make a difference by continuously mastering cutting-edge technologies and applying them fearlessly to real-world challenges.</p>
+        </div>
+        <div class="stats">
+          <div class="stat glass reveal"><h4 data-count="3">0</h4><span>Projects</span></div>
+          <div class="stat glass reveal"><h4 data-count="2">0</h4><span>Hackathons</span></div>
+          <div class="stat glass reveal"><h4 data-count="15">0</h4><span>Technologies</span></div>
+          <div class="stat glass reveal"><h4 data-count="24">0</h4><span>Hour Builds</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section alt" id="skills">
+    <div class="container">
+      <h3 class="title reveal"><span>02.</span> Technical Skills</h3>
+      <div class="skills-grid">
+        <div class="skill-card glass reveal">
+          <div class="icon">🎨</div>
+          <h4>Frontend</h4>
+          <div class="tags blue">
+            <span>JavaScript</span><span>TypeScript</span><span>React.js</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="skill-card glass reveal">
+          <div class="icon">⚙️</div>
+          <h4>Backend</h4>
+          <div class="tags blue">
+            <span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>GraphQL</span>
+          </div>
+        </div>
+        <div class="skill-card glass reveal">
+          <div class="icon">🗄️</div>
+          <h4>Databases</h4>
+          <div class="tags green">
+            <span>MySQL</span><span>MongoDB</span><span>PostgreSQL</span>
+          </div>
+        </div>
+        <div class="skill-card glass reveal">
+          <div class="icon">🧠</div>
+          <h4>AI / ML (from projects)</h4>
+          <div class="tags gold">
+            <span>Python</span><span>TensorFlow</span><span>Scikit-learn</span><span>Pandas</span><span>Flask</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h3 class="title reveal"><span>03.</span> Projects</h3>
+      <div class="projects-grid">
+        <article class="project glass tilt reveal">
+          <div class="p-top"><span class="folder">📁</span><span class="p-num">01</span></div>
+          <h4>AI-Powered Chatbot</h4>
+          <p>Built an intelligent conversational chatbot using deep learning and NLP techniques. Integrated a React frontend with a Node.js backend and a TensorFlow-based inference engine.</p>
+          <ul class="stack"><li>Python</li><li>TensorFlow</li><li>React</li><li>Node.js</li></ul>
+        </article>
+        <article class="project glass tilt reveal">
+          <div class="p-top"><span class="folder">🛒</span><span class="p-num">02</span></div>
+          <h4>Full Stack E-Commerce Platform</h4>
+          <p>Developed a complete e-commerce web app with user authentication, product catalog, cart management, and payment integration using REST APIs and MongoDB Atlas.</p>
+          <ul class="stack"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+        </article>
+        <article class="project glass tilt reveal">
+          <div class="p-top"><span class="folder">📊</span><span class="p-num">03</span></div>
+          <h4>Student Performance Predictor</h4>
+          <p>Created a machine learning model that predicts student academic performance based on multiple features. Deployed as a web service using Flask with a clean data visualization dashboard.</p>
+          <ul class="stack"><li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>Flask</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section alt" id="experience">
+    <div class="container">
+      <h3 class="title reveal"><span>04.</span> Experience / Competitions</h3>
+      <div class="timeline">
+        <div class="t-item reveal">
+          <div class="dot"></div>
+          <div class="t-card glass">
+            <span class="date">3rd - 4th April 2025</span>
+            <h4>National Level Hackathon</h4>
+            <h5>Smt. Kamala &amp; Sri Venkappa M. Agadi College of Engg. &amp; Tech.</h5>
+            <p>Developed a real-time collaborative web app within 24 hours as part of a 3-member team. Focused on problem-solving, rapid prototyping, and full-stack integration.</p>
+          </div>
+        </div>
+        <div class="t-item reveal">
+          <div class="dot"></div>
+          <div class="t-card glass">
+            <span class="date">5th - 6th May 2026</span>
+            <h4>24-Hour National Hackathon</h4>
+            <h5>AGM Rural College of Engg. &amp; Tech., Hubli</h5>
+            <p>Competed at national level, building an AI-driven solution for smart resource management. Gained hands-on experience in team collaboration, ideation, and deployment under pressure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <h3 class="title reveal"><span>05.</span> Education</h3>
+      <div class="edu glass reveal">
+        <div class="edu-icon">🎓</div>
+        <div>
+          <h4>Bachelor of Engineering in Computer Science</h4>
+          <h5>Smt. Kamala and Sri Venkappa M. Agadi College of Engineering &amp; Technology</h5>
+          <p>Affiliated to VTU (Visvesvaraya Technological University), Belagavi</p>
+          <span class="badge">4th Semester • Currently Pursuing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section alt" id="contact">
+    <div class="container narrow">
+      <h3 class="title reveal"><span>06.</span> Get In Touch</h3>
+      <p class="center reveal">I'm open to internships, collaborations and new opportunities. Say hello!</p>
+      <div class="contact-grid">
+        <a class="c-card glass reveal" href="mailto:praveensindagi744@gmail.com"><span>✉</span><h5>Email</h5><p>praveensindagi744@gmail.com</p></a>
+        <a class="c-card glass reveal" href="https://github.com/praveensindagi" target="_blank" rel="noopener"><span>⌘</span><h5>GitHub</h5><p>github.com/praveensindagi</p></a>
+        <div class="c-card glass reveal"><span>⌂</span><h5>Location</h5><p>Hubli, Karnataka</p></div>
+      </div>
+
+      <form class="form glass reveal" id="form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="msg" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p class="note" id="note"></p>
+      </form>
+    </div>
+  </section>
+
+  </div><!-- /portfolioView -->
+
+  <!-- ================= BIODATA VIEW ================= -->
+  <main id="biodataView" class="bio" hidden>
+    <div class="container narrow">
+      <div class="bio-head">
+        <h2 class="bio-title">BIO<span>DATA</span></h2>
+        <p class="bio-sub">Praveen Mallesh Sindagi</p>
+      </div>
+
+      <div class="bio-grid">
+        <!-- Personal -->
+        <section class="bio-card glass">
+          <h3><span class="b-icon">👤</span> Personal Details</h3>
+          <dl>
+            <div><dt>Name</dt><dd>Praveen Mallesh Sindagi</dd></div>
+            <div><dt>Date of Birth</dt><dd>05/03/2006 (Age: 20)</dd></div>
+            <div><dt>Gender</dt><dd>Male</dd></div>
+            <div><dt>Nationality</dt><dd>Indian</dd></div>
+            <div><dt>Languages Known</dt><dd>Kannada, English, Hindi</dd></div>
+          </dl>
+        </section>
+
+        <!-- Contact -->
+        <section class="bio-card glass">
+          <h3><span class="b-icon">📞</span> Contact Details</h3>
+          <dl>
+            <div><dt>Phone</dt><dd><a href="tel:+916362241940">+91 6362241940</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:praveensindagi744@gmail.com">praveensindagi744@gmail.com</a></dd></div>
+            <div><dt>Address</dt><dd>#39, Nehru Nagar, Gokul Road, Hubli, Karnataka</dd></div>
+            <div><dt>LinkedIn</dt><dd>Praveen Sindagi</dd></div>
+          </dl>
+        </section>
+
+        <!-- Education -->
+        <section class="bio-card glass wide">
+          <h3><span class="b-icon">🎓</span> Education</h3>
+          <div class="bio-edu">
+            <div class="be-item">
+              <span class="be-dot"></span>
+              <h4>B.E. in Computer Science &amp; Engineering <em>Pursuing</em></h4>
+              <p>Smt. Kamala &amp; Sri Venkappa M. Agadi College of Engineering &amp; Technology</p>
+            </div>
+            <div class="be-item">
+              <span class="be-dot"></span>
+              <h4>Pre-University Course (PUC)</h4>
+              <p>PC Jabin Science College, Hubli</p>
+            </div>
+            <div class="be-item">
+              <span class="be-dot"></span>
+              <h4>SSLC (10th)</h4>
+              <p>St. Ann's High School, Hubli</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills & Interests -->
+        <section class="bio-card glass wide">
+          <h3><span class="b-icon">⚡</span> Skills &amp; Interests</h3>
+          <h5 class="mini">Technical Skills</h5>
+          <div class="tags blue">
+            <span>Python</span><span>OpenCV</span><span>MediaPipe</span><span>MySQL</span><span>C</span><span>Full-Stack Web Development</span><span>AI &amp; ML</span>
+          </div>
+          <h5 class="mini">Key Projects</h5>
+          <div class="tags gold">
+            <span>Driver Drowsiness Alert System</span><span>UPI Fraud Detection</span>
+          </div>
+          <h5 class="mini">Hobbies</h5>
+          <div class="tags green">
+            <span>🏋 Fitness &amp; Weight Training</span><span>💻 Coding</span><span>🎮 Gaming</span>
+          </div>
+        </section>
+
+        <!-- Family -->
+        <section class="bio-card glass wide">
+          <h3><span class="b-icon">🏠</span> Family Details</h3>
+          <dl>
+            <div><dt>Father's Name</dt><dd>Mallesh Sindagi</dd></div>
+            <div><dt>Mother's Name</dt><dd>Rekha Sindagi</dd></div>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Designed &amp; built by <b>Praveen Mallesh Sindagi</b> · © <span id="year"></span></p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
